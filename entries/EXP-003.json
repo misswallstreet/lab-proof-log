@@ -1,0 +1,17 @@
+{
+  "experiment_code": "EXP-003",
+  "category": "milestone",
+  "title": "Automated Unclaimed Cash & Dormant Payouts Sweep — Kickoff",
+  "summary": "Launched an AI-assisted cash-recovery experiment to audit legacy business records for forgotten balances, dormant affiliate and creator payouts, and public unclaimed property records. Day 1 internal file audit surfaced $114.30 across one affiliate dashboard ($16.20 available to withdraw, $81.90 pending, and $16.20 scheduled) plus 10 dormant payment processors, affiliate networks, and creator accounts with historical payouts to verify. Multi-state public unclaimed property sweep is underway.",
+  "metrics": {
+    "pending_usd": 81.9,
+    "scheduled_usd": 16.2,
+    "available_now_usd": 16.2,
+    "day1_identified_usd": 114.3,
+    "dormant_platforms_to_check": 10
+  },
+  "source_links": [],
+  "original_published_at": "2026-12-23T23:52:24.936454Z",
+  "original_source": "Supabase project bmcxdkhhgjpjzrlvqidc public.public_logs",
+  "migrated_to_github_at": "2026-12-30T01:37:13Z"
+}
