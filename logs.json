@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "experiment_code": "EXP-001",
+    "category": "milestone",
+    "title": "X Creator Monetization Workflow Launch & Day 0 Baseline",
+    "summary": "Launched a multi-agent X content workflow for @LaTishaStylesTV focused on build-in-public breakdowns, daily viral trend scouting, and weekly performance reviews. Day 0 baseline (Dec 20, 2026, as of 6:30 PM ET): 9,301 followers; 3 original posts totaling 210 impressions, 8 replies, 4 likes, 1 repost, and 0 bookmarks. Adopted a 2-post daily pairing (1 saveable breakdown or visual story plus 1 builder question on a separate topic) optimized for verified replies and bookmarks.",
+    "metrics": {
+      "likes": 4,
+      "replies": 8,
+      "reposts": 1,
+      "bookmarks": 0,
+      "followers": 9301,
+      "impressions": 210,
+      "baseline_as_of": "2026-12-20T18:30:00-05:00",
+      "original_posts": 3
+    },
+    "source_links": [
+      "https://x.com/i/status/2134687798846468318",
+      "https://x.com/i/status/2134707394802581618",
+      "https://x.com/i/status/2134757825402302914"
+    ],
+    "original_published_at": "2026-12-21T14:00:14.927107Z",
+    "original_source": "Supabase project bmcxdkhhgjpjzrlvqidc public.public_logs",
+    "migrated_to_github_at": "2026-12-30T01:37:13Z"
+  }
+]
