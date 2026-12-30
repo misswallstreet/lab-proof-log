@@ -1,5 +1,22 @@
 [
   {
+    "experiment_code": "EXP-002",
+    "category": "strategy_rule",
+    "title": "Seasonal US Options Swing-Trading Experiment — Rules v1.1 & Kickoff",
+    "summary": "Launched a disciplined US options swing-trading experiment combining seasonal trend screening, manual execution (starting with paper trading for Test #1), and automated exit monitoring. Locked Strategy Rules v1.1: single-leg closest ITM calls/puts only (cash account, no margin); enter only after 10:30 AM ET with all 3 major indexes aligned; require price above 20/50/200 SMAs with clear room to resistance and no holding through earnings; limit orders near the mid with spread and liquidity guardrails; exits at 2:1+ R:R (immediate GTC profit limit at half the room to resistance, max stop at half the profit target plus 20-SMA invalidation, and a seasonal window time stop).",
+    "metrics": {
+      "version": "1.1",
+      "entry_after_et": "10:30",
+      "execution_mode": "paper_trade",
+      "watchlist_size": 5,
+      "min_risk_reward": "2:1"
+    },
+    "source_links": [],
+    "original_published_at": "2026-12-21T14:00:14.927107Z",
+    "original_source": "Supabase project bmcxdkhhgjpjzrlvqidc public.public_logs",
+    "migrated_to_github_at": "2026-12-30T01:37:13Z"
+  },
+  {
     "experiment_code": "EXP-001",
     "category": "milestone",
     "title": "X Creator Monetization Workflow Launch & Day 0 Baseline",
