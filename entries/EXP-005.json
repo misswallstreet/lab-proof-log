@@ -1,0 +1,17 @@
+{
+  "experiment_code": "EXP-005",
+  "category": "milestone",
+  "title": "Facebook Page Contrast Test — Timely Home & Lifestyle Reel Without a Trending Template (pairs with EXP-004)",
+  "summary": "Contrast to EXP-004: the same timely New Year's Eve home and lifestyle topic, posted on the same Facebook Page the same evening. A New Year's Eve centerpiece Reel (on-screen card \"NEW YEARS EVE Centerpiece\"; caption \"Steal my NYE centerpiece setup…\") was posted Dec 30, 2026 at 5:31 PM ET, 22 minutes after the EXP-004 grapes Reel. As of Dec 31, 2026 at 8:01 AM ET it had 36 views (Facebook reported it was getting fewer views than the Page's typical post), 1 engagement, 0 follows, and $0.00 in earnings. The grapes Reel, built on a trending Instagram Edits template, had 4,526 views. Linked: EXP-004.",
+  "metrics": {
+    "views": 36,
+    "engagements": 1,
+    "follows": 0,
+    "earnings_usd": 0.0,
+    "results_as_of": "2026-12-31T08:01:00-05:00"
+  },
+  "source_links": [],
+  "original_published_at": "2026-12-31T13:03:13Z",
+  "original_source": "First published in misswallstreet/lab-proof-log",
+  "migrated_to_github_at": null
+}
