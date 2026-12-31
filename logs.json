@@ -1,5 +1,27 @@
 [
   {
+    "experiment_code": "EXP-004",
+    "category": "milestone",
+    "title": "Facebook Page Content Angle Test — Timely Home & Lifestyle Reel",
+    "summary": "Tested whether a Facebook Page gets more reach from timely home and lifestyle content built on a trending Instagram Edits app template than from AI and money topics. A New Year's Eve grapes Reel (\"this is your sign to eat 12 grapes at midnight on new years eve\"; caption \"Steal my no-alcohol NYE grapes\") was posted Dec 30, 2026 at 5:09 PM ET. As of Dec 31, 2026 at 7:40 AM ET it had 4,526 views (Facebook reported 4,262% more views than the Page's typical post), 75 engagements, 1 follow, and $0.00 in earnings. Facebook monetization progress moved from 13,245 to 18,178 of 1,000,000, with 17 days left in the window. Next: a repeatable workflow targeting 2–3 Reels a day.",
+    "metrics": {
+      "views": 4526,
+      "vs_typical_post_pct": 4262,
+      "engagements": 75,
+      "follows": 1,
+      "earnings_usd": 0.0,
+      "monetization_progress_before": 13245,
+      "monetization_progress_after": 18178,
+      "monetization_goal": 1000000,
+      "days_left": 17,
+      "results_as_of": "2026-12-31T07:40:00-05:00"
+    },
+    "source_links": [],
+    "original_published_at": "2026-12-31T12:59:15Z",
+    "original_source": "First published in misswallstreet/lab-proof-log",
+    "migrated_to_github_at": null
+  },
+  {
     "experiment_code": "EXP-003",
     "category": "milestone",
     "title": "Automated Unclaimed Cash & Dormant Payouts Sweep — Kickoff",
